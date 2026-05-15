@@ -5,14 +5,13 @@ import StatusMessage from './components/StatusMessage'
 import './App.css'
 
 function App() {
-  // 4 tane useState
+  
   const [username, setUsername] = useState('')
   const [userData, setUserData] = useState(null)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
 
-  // Arama işlemini tetiklemek için bir state daha kullanabiliriz (opsiyonel)
-  // Ancak 4 state dendiği için bu 4'ü yeterli.
+  
   
   const handleSearch = async () => {
     if (!username.trim()) return
